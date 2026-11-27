@@ -8,6 +8,13 @@
 
 ---
 
+🏠 **Recently in my homelab** (auto-updated weekly):
+
+<!--HOMELAB:START-->
+<!--HOMELAB:END-->
+
+---
+
 🔭 My hobby projects are:
 * Robotics and autonomous systems: experimenting with [ROS](https://en.wikipedia.org/wiki/Robot_Operating_System) for self guiding robotic platforms
 * Self-hosting: [theseus](https://github.com/tsdaemon/theseus) is my continiously evolving home server automation
