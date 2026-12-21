@@ -11,9 +11,9 @@
 🏠 **Recently in my homelab** (auto-updated weekly):
 
 <!--HOMELAB:START-->
-**[tsdfm](https://github.com/tsdaemon/tsdfm)** — 🔧 18 commits this week.
+**[tsdfm](https://github.com/tsdaemon/tsdfm)** — 🔧 4 commits this week.
 
-<sub>Last 7 days · summarized by an LLM · updated 2026-12-15</sub>
+<sub>Last 7 days · summarized by an LLM · updated 2026-12-21</sub>
 <!--HOMELAB:END-->
 
 ---
